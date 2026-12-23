@@ -1,0 +1,33 @@
+{
+ "n": 3985,
+ "name": "Score Builder Planner",
+ "function": "financial planner for credit & score with adjustable goals, deadlines and priorities",
+ "palette": "#bef264",
+ "layout": "pilltop",
+ "port": 39850,
+ "defaults": [
+  5000.0,
+  800.0,
+  400.0,
+  12.0
+ ],
+ "result": [
+  4200.0,
+  350.0,
+  5600.0,
+  16.0
+ ],
+ "inputs": [
+  "Goal amount",
+  "Already set aside",
+  "Monthly contribution",
+  "Months until the deadline"
+ ],
+ "outputs": [
+  "Still to set aside",
+  "Monthly amount needed",
+  "Projected at deadline (current pace)",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M96 20 #bef26450 24 24 52 24 96 #bef26468 94 94 66 96 20Z M28 92 #bef26448 62 70 42 92 26\" fill=\"none\" stroke=\"#bef264\" stroke-width=\"7\"/></svg>"
+}
