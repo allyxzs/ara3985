@@ -1,0 +1,10 @@
+name: ara3985
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Score Builder Planner — financial planner for credit & score with adjustable goals, deadlines and priorities (ARA 3985, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3985:
+    main: src/main.cr
